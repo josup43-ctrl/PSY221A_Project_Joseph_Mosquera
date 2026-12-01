@@ -13,6 +13,9 @@ editor:
     wrap: 72
 ---
 
+###JK: Good work! Nothing to revise :) ###
+
+
 #this is all for knitting & exporting knitted quarto/markdown #toc true
 adds table of contents #fold allows you to fold/unfold the generated
 subcode #echo true gives you the sub code that is generated
